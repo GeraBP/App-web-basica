@@ -1,0 +1,10 @@
+{% extends "layout.html" %}
+
+{% block content %}
+    <h1>Coloque un archivo de texto para leer.</h1>
+    <br>
+    <form action="/upload" method="POST" enctype="multipart/form-data">
+        <input type="file" name="txt" id="txt" accept=".txt">
+        <input type="submit" value="Enviar">
+    </form>   
+{% endblock %}
